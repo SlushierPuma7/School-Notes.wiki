@@ -25,5 +25,17 @@
             <li>Wireshark is an application that analyzes network packets and is used by opening the application and pressing the blue fin to start recording and analyzing the packet traffic and then can be stopped to look at the packets in detail.</li>
             <li>To find a particular protocol, you can type the protocol in the search bar and press enter to filter the packets to the desired protocol.</li>
         </ul>
+        <h1>Lab 3-1</h1>
+        <ul>
+            <li>Summary: In this lab, I learned how to clear ARP caches and view ARP packets that Wireshark captured in Kali.</li>
+            <li>We used the command IP -s -s neigh flush all to clear all the ARP caches in the VM. The other command that works on older Kali systems is arp -d, but this command didn't work on the version of Kali I was using.</li>
+            <li>I also learned through this lab and previous labs that packets that are from a different location that isn't in the network or switches don't show their MAC address in Wireshark. The default gateway is the recorded MAC address because the packet has to travel through the default gateway to reach the PC. But if the packets are coming from other systems on the network, I'm able to see their MAC address.</li>
+        </ul>
+        <h1>Lab 3-2</h1>
+        <ul>
+            <li>Summary: In this lab, I learned how to view and read ICMP packets in Wireshark.</li>
+            <li>ARP stands for Address Resolution Protocol which is a protocol that connects MAC addresses in a LAN.</li>
+            <li>To capture a packet, start the capture on wireshark through the ethernet, and then packets will start to flood in. ARP and ICMP packets can be seen when there is either a ping or a broadcast.</li>
+        </ul>
     </body>
 </html>

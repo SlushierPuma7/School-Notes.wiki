@@ -37,5 +37,27 @@
             <li>ARP stands for Address Resolution Protocol which is a protocol that connects MAC addresses in a LAN.</li>
             <li>To capture a packet, start the capture on wireshark through the ethernet, and then packets will start to flood in. ARP and ICMP packets can be seen when there is either a ping or a broadcast.</li>
         </ul>
+        <h1>Lab 4-1</h1>
+        <ul>
+            <li>Summary: In this lab, we learned the basics of CISCO Packet Tracer using switches and computers and I learned the simple design of a layer 2 connection.</li>
+            <li>In CISCO Packet Tracer, IP addresses and subnet masks must be input manually.</li>
+            <li>The switch will record the MAC addresses, the type of connection, and which port the systems are connected to the switch.</li>
+        </ul>
+        <h1>Lab 4-2</h1>
+        <ul>
+            <li>Summary: In this lab, I used a multilayer switch instead of the normal switch used in the previous lab and learned how to use the simulation mode within CISCO.</li>
+            <li>To set gateway addresses, you must click on a PC, go to the config tab, go to settings, and type in the desired gateway address.</li>
+            <li>To set IP addresses and subnet masks, you click on the PC, go to the config tab, and go to fastethernet0 on the side to input the IP address and the subnet mask.</li>
+            <li>To enter simulation mode, you click on the stopwatch in the lower right-hand corner of the window and it will say simulation. This will allow you to preview the packets that are traversing through the network that you created.</li>
+            <li>In simulation mode, you can click on the filter button and it will bring up a list of protocols that you can deselect and select so you can view the desired packets.</li>
+        </ul>
+        <h1>Lab 4-3</h1>
+        <ul>
+            <li>Summary: In this lab, I used two new components, a router and a server, to get a better understanding of packets traversing through a network and how the implementation of the two new components affects the type and number of packets that traverse through the network.</li>
+            <li>As described above, simulation mode can be used to see how packets travel and the packets can be filtered using the filter button to see the desired packets. You can also view the source and destination of the packets by clicking on the packet in the simulation window.</li>
+            <li>To save the configurations on a router, you go to the config tab in the router and click save NVRAM. You can check to make sure that it is saved by going to the physical tab and clicking the power button on the router to turn it off. Then click it again to power it on and click the fast forward button to confirm that the connection is still good.</li>
+            <li>After configuring a router, go to the FastEthernet adapters and make sure to turn them on.</li>
+            <li>Always filter the simulation packets for what you are looking for otherwise it's like searching through a pile of 100 papers for the right document you need.</li>
+        </ul>
     </body>
 </html>

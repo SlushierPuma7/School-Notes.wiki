@@ -61,7 +61,7 @@
         </ul>
         <h1>Lab 5-1</h1>
         <ul>
-            <li>Summary:</li>
+            <li>Summary: In this lab, we had to use our prior knowledge and experience for the most part to setup a router with three networks and following that, use a sniffer to see packets that pass through it.</li>
             <li>Connecting a PC to a router requires a copper cross-over cable to connect. The IPv4 address in the router is going to be the same as the default gateway for the PCs.</li>
             <li>The sniffer needs a copper cross-over wire to connect to a switch or hub, but a copper straight-through wire will be needed to connect to a router. The sniffer can pick up packets traveling through the connection that the sniffer is a part of.</li>
             <li>Each connection going off the router is its own network. Each one needs a different gateway address. Similar to 192.168.1.1 and 192.168.2.1.</li>

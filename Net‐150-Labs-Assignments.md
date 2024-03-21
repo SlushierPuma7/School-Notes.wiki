@@ -66,5 +66,16 @@
             <li>The sniffer needs a copper cross-over wire to connect to a switch or hub, but a copper straight-through wire will be needed to connect to a router. The sniffer can pick up packets traveling through the connection that the sniffer is a part of.</li>
             <li>Each connection going off the router is its own network. Each one needs a different gateway address. Similar to 192.168.1.1 and 192.168.2.1.</li>
         </ul>
+        <h1>Lab 7.1</h1>
+        <ul>
+            <li>For deliverable 1, I had an issue determining the network addresses. My issue revolved around how to assign the network address but after the class on Monday, March 18th. I kinda figured it out. Using the increments for the specific subnet mask made it easier. The subnet mask is based on the CIDR and the last value in the subnet mask is the increment. For example, 255.255.248.0, or 11111111.11111111.11111000.00000000, is /21. The last available bit value is 8, so the increment is 8 and is what is started with for /21.</li>
+            <li>Deliverable-2/3 comprised of Cisco Packet Tracer where we connected two routers and communicated between routers.</li>
+            <li>My issue with deliverable-2/3 was primarily a result of my incompetence in deliverable-1. I messed up my subnet table and had to fix it. I also ran into mis-input mistakes where I had a typo in the IP address. To find my mistake, I pinged all the PC's in the subnet to see where the mistake was. I found that the mistake was in the IP address and corrected it. After correcting the IP address, I was able to ping to and from the device without any errors.</li>
+            <li>The connections between routers is a subnet of a network. So, if there were 3 subnets connected to 1 router and another 4 to another, there would be a total of 8 when the two routers are connected.</li>
+            <li>To connect 2 or more routers, the serial NIM port needs to be used.</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/School-Notes/assets/139382723/983680a3-19a0-4f93-8991-80da9d9610c5"></li>
+            <li>The above image is an example of a subnet table that uses increments to make a network. The image below is the network that was created using the table.</li>
+            <li><img alt="image" src="https://github.com/SlushierPuma7/School-Notes/assets/139382723/75e5fc36-5733-4bf7-9aa1-a471ddd78ce3"></li>
+        </ul>
     </body>
 </html>

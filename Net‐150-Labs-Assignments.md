@@ -77,5 +77,14 @@
             <li>The above image is an example of a subnet table that uses increments to make a network. The image below is the network that was created using the table.</li>
             <li><img alt="image" src="https://github.com/SlushierPuma7/School-Notes/assets/139382723/75e5fc36-5733-4bf7-9aa1-a471ddd78ce3"></li>
         </ul>
+        <h1>Lab 9.1</h1>
+        <ul>
+            <li>For this lab, we used static routing to set up a network with 3 routers.</li>
+            <li>Tip: use the circles and squares to identify where the networks are and type the network ID in the area.</li>
+            <li>Enable command: The enable command allows you to enter the privilege exec mode.</li>
+            <li>Configure terminal command: This command allows users to enter the IP configuration section.</li>
+            <li>IP route command: This command is used for static routing to let other computers know where certain networks are. Format: IP route (Network IP) (Subnet mask) (what router port to go through).</li>
+            <li>Note to self: Refer to lab google doc for image of network.</li>
+        </ul>
     </body>
 </html>

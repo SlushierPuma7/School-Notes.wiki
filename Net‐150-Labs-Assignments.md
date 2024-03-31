@@ -91,6 +91,7 @@
             <li>Summary: In this lab, I learned how to use RIP in Cisco Packet Tracer.</li>
             <li>To get to router rip configuration in CLI; Command enable, config t, router rip, version 2. After getting to the Router RIP configuration, put in the connecting networks using network [network address].</li>
             <li>To see the details of RIP packets, the simulation mode can be activated and RIPv2 packets can be seen in there.</li>
+            <li>I had no issues with the lab.</li>
         </ul>
         <h1>Lab 10-2</h1>
         <ul>
@@ -107,8 +108,8 @@
             <li>"copy running-config startup-config" command is used to save the running configuration; or "copy run start" for short.</li>
             <li>command "reload" is the restart command</li>
             <li>If you want to erase the changes made, the command "erase" will erase everything.</li>
-            <li></li>
-            <li></li>
+            <li>Me and my partner had to try multiple machines before we found one that worked.</li>
+            <li>Me and my partner forgot a screenshot and had to restart and get back up to the point the screenshot was at to complete the lab.</li>
         </ul>
     </body>
 </html>

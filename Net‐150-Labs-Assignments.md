@@ -86,5 +86,29 @@
             <li>IP route command: This command is used for static routing to let other computers know where certain networks are. Format: IP route (Network IP) (Subnet mask) (what router port to go through).</li>
             <li>Note to self: Refer to lab google doc for image of network.</li>
         </ul>
+        <h1>Lab 10-1</h1>
+        <ul>
+            <li>Summary: In this lab, I learned how to use RIP in Cisco Packet Tracer.</li>
+            <li>To get to router rip configuration in CLI; Command enable, config t, router rip, version 2. After getting to the Router RIP configuration, put in the connecting networks using network [network address].</li>
+            <li>To see the details of RIP packets, the simulation mode can be activated and RIPv2 packets can be seen in there.</li>
+        </ul>
+        <h1>Lab 10-2</h1>
+        <ul>
+            <li>Summary: In this lab, we used a CISCO IOS to get a basic understanding of how to set up a router.</li>
+            <li>The Windows tool PUTTY was used and the connection type serial(COM#). A USB/serial console cable was used to connect to the router.</li>
+            <li>The command "?" will list all the commands available in whatever mode you are in.</li>
+            <li>The serial can be found in device manager under ports. </li>
+            <li>To auto-complete commands, the tab key can auto-complete the command with enough information.</li>
+            <li>To view the configurations made to the router, the command "show running-config" or "show run" for short views the configuration.</li>
+            <li>Command "enable" enters privileged mode.</li>
+            <li>"interface FastEthernet x/x" command is used to configure a specific port</li>
+            <li>command "IP address [desired IP] [subnet mask]" is used to assign an IP address for that port.</li>
+            <li>To remove configurations, type "no" before the configuration command to remove it.</li>
+            <li>"copy running-config startup-config" command is used to save the running configuration; or "copy run start" for short.</li>
+            <li>command "reload" is the restart command</li>
+            <li>If you want to erase the changes made, the command "erase" will erase everything.</li>
+            <li></li>
+            <li></li>
+        </ul>
     </body>
 </html>

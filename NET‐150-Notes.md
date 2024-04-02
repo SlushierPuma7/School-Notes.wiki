@@ -14,6 +14,9 @@
             <li>command "show run" shows the configuration table.</li>
             <li>command "ip address [desired ip] [subnet mask]" to assign an IP address.</li>
             <li>command "router rip" to enable router configuration </li>
+            <li>command "vlan #" to make a new VLAN</li>
+            <li>command "name xxx" to name the VLAN</li>
+            <li>command "switchport access vlan #" to assign a VLAN to a port.</li>
         </ul>
     </body>
 </html>

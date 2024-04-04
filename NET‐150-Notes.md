@@ -19,6 +19,7 @@ Access and Trunk] For Trunk, you need to specify an encapsulation type, like dot
             <li>command "name xxx" to name the VLAN</li>
             <li>command "switchport access vlan #" to assign a VLAN to a port.</li>
             <li>command "interface range 'ethernet' '1/0/1-5'" sets up a range of ports to be assigned. The '' indicates examples that were used. these can be changed depending on the name of the port</li>
+            <li>To setup a sub-interface, you add a ".#" to the end of "interface ethernet x/x/x.#." Next, you do encapsulation, then ip address, and repeat.</li>
         </ul>
     </body>
 </html>

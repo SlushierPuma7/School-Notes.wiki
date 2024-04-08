@@ -111,5 +111,18 @@
             <li>Me and my partner had to try multiple machines before we found one that worked.</li>
             <li>Me and my partner forgot a screenshot and had to restart and get back up to the point the screenshot was at to complete the lab.</li>
         </ul>
+        <h1>Lab 11-1</h1>
+        <ul>
+            <li>Summay: I set up a VLAN using 3 subnets with 1 router, 3 switches, and 9 computers.</li>
+            <li>To set up a VLAN, go into a switch, go to config, VLAN, and add a number and a name. Connect the PCs to the switch and assign a VLAN to each port on the switch. With multiple switches or a switch to a router, the port will have to be switched from access to trunk.</li>
+            <li>command "switchport mode [mode that you want to enter]" switches what mode the port is in. [ Access and Trunk] For Trunk, you need to specify an encapsulation type, like dot1q.</li>
+            <li>The actual code can be seen in NET-150 notes under CISCO Packet Tracer Code.</li>
+        </ul>
+        <h1>Lab 11-2</h1>
+        <ul>
+            <li>Summary: In this lab, I connected the router and the 3rd switch to establish a connection between VLANs.</li>
+            <li>If native is assigned to a VLAN, you must remove encapsulation by using "no encapsulation dotlQ # native.</li>
+            <li>You must input the VLANs into the router as it was done on the switch/es.</li>
+        </ul>
     </body>
 </html>

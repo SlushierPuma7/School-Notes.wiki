@@ -129,6 +129,7 @@
             <li>Summary: In this Lab, we learned how to use DHCP protocol to set up a wireless network.</li>
             <li>With a Wireless router, go to GUI to set up the Internet and Network. For this lab, we used a static connection type to assign the IP address, subnet mask, and default gateway. DHCP protocol was enabled for the Network and IP address and subnet mask was all that needed to be set up.</li>
             <li>In the Laptops, going to Desktop and PC Wireless is where you can configure the wireless connection. Depending on whether or not SSID Broadcasting is enabled or not in basic wireless settings on the wireless router, will determine how to setup the connection on the laptop. With it enabled, the network would appear in the connect tab of PC Wireless, otherwise, you have to go to the profile tab and create a profile, go to advanced setup, and manually put in the information to connect.</li>
+            <li>There were 2 issues I had with the lab; One was messing up the SSID name and the second was not realizing the ports on the router weren't on. For the first issue, I had to go in and reanalyze the SSID name to see if there was a typo, there was, so I retyped it to be correct. The second issue I spend a good 10-15 minutes looking for why they weren't connecting when I noticed the port wasn't turned on.</li>
         </ul>
         <h1>Lab 12-2</h1>
         <ul>

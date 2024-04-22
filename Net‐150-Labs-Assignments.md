@@ -124,5 +124,17 @@
             <li>If native is assigned to a VLAN, you must remove encapsulation by using "no encapsulation dotlQ # native.</li>
             <li>You must input the VLANs into the router as it was done on the switch/es.</li>
         </ul>
+        <h1>Lab 12-1</h1>
+        <ul>
+            <li>Summary: In this Lab, we learned how to use DHCP protocol to set up a wireless network.</li>
+            <li>With a Wireless router, go to GUI to set up the Internet and Network. For this lab, we used a static connection type to assign the IP address, subnet mask, and default gateway. DHCP protocol was enabled for the Network and IP address and subnet mask was all that needed to be set up.</li>
+            <li>In the Laptops, going to Desktop and PC Wireless is where you can configure the wireless connection. Depending on whether or not SSID Broadcasting is enabled or not in basic wireless settings on the wireless router, will determine how to setup the connection on the laptop. With it enabled, the network would appear in the connect tab of PC Wireless, otherwise, you have to go to the profile tab and create a profile, go to advanced setup, and manually put in the information to connect.</li>
+        </ul>
+        <h1>Lab 12-2</h1>
+        <ul>
+            <li>Summary: In this lab, we left the SSID broadcast on and switched it off closer to the end of the lab.</li>
+            <li>This lab follows the same as the above besides the fact that IP address information and DHCP protocol information were already inputted. All I did was set up the wireless router and connect to Laptops by going to the connect tab and putting in the passphrase to connect.</li>
+            <li>Make sure the SSID name and the passphrase are the same when connecting a laptop to the wireless network.</li>
+        </ul>
     </body>
 </html>

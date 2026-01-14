@@ -1,4 +1,4 @@
-### Notes for SEC-350. This page will contain both class notes and lab notes.
+Notes for SEC-350. This page will contain both class notes and lab notes.
 
 # Class Notes
 ### 1/14/2026
